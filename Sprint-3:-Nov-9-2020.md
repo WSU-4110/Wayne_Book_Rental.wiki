@@ -5,3 +5,4 @@
 * **Jad:** Search by specific category
 * **AK:** Working rating system and contacting renter
 * **George:** Renting History
+

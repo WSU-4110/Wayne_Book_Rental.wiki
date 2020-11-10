@@ -6,3 +6,4 @@
 * **AK:** Working rating system and contacting renter
 * **George:** Renting History
 
+Meeting lasted for 30 minutes.
